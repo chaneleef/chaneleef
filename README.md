@@ -4,7 +4,7 @@ I'm a Computer Science student and aspiring software engineer. I've interned in 
 
 ### What I'm Building
 
-**PantryPlus** -a smart pantry app that helps households track their food inventory with barcode scanning. Built with a team of four over two semesters, from specification and design to implementation, using Scrum sprints, Jira, and GitHub.
+**PantryPlus** - a smart pantry app that helps households track their food inventory with barcode scanning. Built with a team of four over two semesters, from specification and design to implementation, using Scrum sprints, Jira, and GitHub.
 
 **Mixtape** - an iOS app built in Swift where friends share a song every day and connect through their music taste. An idea I've carried for a long time, finally coming to life. (In progress)
 
