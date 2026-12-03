@@ -1,37 +1,32 @@
-# Hey there! 👋 I'm Chanelee
+# Hi! I'm Chanelee
 
 I'm a **Computer Science student and aspiring Software Engineer** who enjoys building software that solves real problems.
 
-My experience spans **application development, backend engineering, cloud infrastructure, data, and AI**. Through my application development internships in fintech, I've worked with production systems and technologies including **Java, Python, SQL, AWS, GitLab CI/CD, Lambda, S3, and RDS**.
-
-### What I Work With
-
-**Languages:**
-Java • Python • JavaScript • SQL • HTML/CSS
-
-**Frameworks & Tools:**
-React • Node.js • Express • MongoDB • Git • GitLab • GitHub
-
-**Cloud & Infrastructure:**
-AWS • Lambda • S3 • RDS • EC2 • CI/CD
-
-**Currently Learning:**
-AI Engineering • Cloud Infrastructure • Distributed Systems • Backend Development
+I'm a CS student and aspiring software engineer. I've interned in fintech software development, working on backend processes, data pipelines, and CI/CD with Java, Python, SQL, and AWS.
 
 ### What I'm Building
 
-* **Kawaii Notes App** — a full-stack notes application built with React, Node.js, and MongoDB
-* **PawPal+** — an AI-powered pet scheduling assistant built with Streamlit
+**PantryPlus** -a smart pantry app that helps households track their food inventory with barcode scanning. Built with a team of four over two semesters, from specification and design to implementation, using Scrum sprints, Jira, and GitHub.
 
-### Experience
+**Mixtape** - an iOS app built in Swift where friends share a song every day and connect through their music taste. An idea I've carried for a long time, finally coming to life. (In progress)
 
-I've worked in **fintech application development**, building and integrating software used in enterprise environments. I've worked on backend processes, cloud-based automation, data pipelines, analytics, and CI/CD workflows.
+**LittleChefVR** - a single-player virtual reality cooking game inspired by my favorite game, Overcooked. (In progress)
+
+-> **Past Projects**
+
+          Kawaii Notes App - Full-stack notes app with React, Node.js, and MongoDB
+
+          PawPal+ - AI pet scheduling assistant built with Streamlit
+          
+### Technical Skills
+
+Java, Python, JavaScript, Swift, SQL, React, Node.js, MongoDB, AWS, Git
 
 ### Outside of Code
 
-When I'm not coding, you'll probably find me crocheting, playing video games, reading, watching movies, or planning my next trip. 
+When I'm not coding, you'll probably find me crocheting, playing video games, reading, watching movies, or planning my next trip.
 
-I studied abroad in **Madrid**, and one of my biggest goals is to travel the world.
+I studied abroad in Madrid, and one of my biggest goals is to travel the world.
 
 ### Let's Connect
 
