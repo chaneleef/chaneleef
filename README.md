@@ -1,8 +1,6 @@
 # Hi! I'm Chanelee
 
-I'm a **Computer Science student and aspiring Software Engineer** who enjoys building software that solves real problems.
-
-I'm a CS student and aspiring software engineer. I've interned in fintech software development, working on backend processes, data pipelines, and CI/CD with Java, Python, SQL, and AWS.
+I'm a Computer Science student and aspiring software engineer. I've interned in fintech software development, working on backend processes, data pipelines, and CI/CD with Java, Python, SQL, and AWS.
 
 ### What I'm Building
 
