@@ -12,7 +12,7 @@ I'm a Computer Science student and aspiring software engineer. I've interned in 
 
 -> **Past Projects**
 
-          Kawaii Notes App - Full-stack notes app with React, Node.js, and MongoDB
+          Lumi Notes App - Full-stack notes app with React, Node.js, and MongoDB
 
           PawPal+ - AI pet scheduling assistant built with Streamlit
           
