@@ -2,29 +2,22 @@
 
 I'm a Computer Science student and aspiring software engineer. I've interned in fintech software development, working on backend processes, data pipelines, and CI/CD with Java, Python, SQL, and AWS.
 
-### What I'm Building
+### Projects
 
-**PantryPlus** - a smart pantry app that helps households track their food inventory with barcode scanning. Built with a team of four over two semesters, from specification and design to implementation, using Scrum sprints, Jira, and GitHub.
+* **[PantryPlus](https://github.com/samschneiderr/Team7_PantryPlus)** - A smart pantry app that helps households track their food with barcode scanning. Built in Python with a team of four over two semesters, from design to implementation, using Scrum sprints, Jira, and GitHub.
+* **[LittleChefVR](https://github.com/chaneleef/LittleChefVR)** - A single-player VR cooking game inspired by my favorite game, Overcooked. Built in Unity and C# for Meta Quest, with motion-based chopping, grabbing, and timed orders.
+* **[Lumi Notes](https://github.com/chaneleef/Lumi-Notes)** - Full-stack notes app with React, Node.js, Express, and MongoDB. Includes JWT authentication, Redis rate limiting, and a guest mode.
+* **[CircleSuggest](https://github.com/chaneleef/CircleSuggest)** - A social network recommender built with Python and NetworkX.
+* **[Mini Movie Watchlist](https://github.com/chaneleef/Mini_Movie_Watchlist)** - An iOS app for rating movies, built in Swift.
+* **PawPal+** - AI pet scheduling assistant built with Streamlit.
 
-**Mixtape** - an iOS app built in Swift where friends share a song every day and connect through their music taste. An idea I've carried for a long time, finally coming to life. (In progress)
-
-**LittleChefVR** - a single-player virtual reality cooking game inspired by my favorite game, Overcooked. (In progress)
-
--> **Past Projects**
-
-          Lumi Notes App - Full-stack notes app with React, Node.js, and MongoDB
-
-          PawPal+ - AI pet scheduling assistant built with Streamlit
-          
 ### Technical Skills
 
-Java, Python, JavaScript, Swift, SQL, React, Node.js, MongoDB, AWS, Git
+Java, Python, JavaScript, C#, Swift, SQL, React, Node.js, Express, MongoDB, Redis, Unity, AWS, Git
 
 ### Outside of Code
 
-When I'm not coding, you'll probably find me crocheting, playing video games, reading, watching movies, or planning my next trip.
-
-I studied abroad in Madrid, and one of my biggest goals is to travel the world.
+When I'm not coding, you'll probably find me crocheting, playing video games, reading, watching movies, or planning my next trip. I studied abroad in Madrid, and one of my biggest goals is to travel the world.
 
 ### Let's Connect
 
