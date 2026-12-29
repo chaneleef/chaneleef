@@ -9,7 +9,7 @@ I'm a Computer Science student and aspiring software engineer. I've interned in 
 * **[Lumi Notes](https://github.com/chaneleef/Lumi-Notes)** - Full-stack notes app with React, Node.js, Express, and MongoDB. Includes JWT authentication, Redis rate limiting, and a guest mode.
 * **[CircleSuggest](https://github.com/chaneleef/CircleSuggest)** - A social network recommender built with Python and NetworkX.
 * **[Mini Movie Watchlist](https://github.com/chaneleef/Mini_Movie_Watchlist)** - An iOS app for rating movies, built in Swift.
-* **PawPal+** - AI pet scheduling assistant built with Streamlit.
+* **[PawPal+](https://github.com/chaneleef/ai110-module2show-pawpal-starter)** - AI pet scheduling assistant built with Streamlit.
 
 ### Technical Skills
 
